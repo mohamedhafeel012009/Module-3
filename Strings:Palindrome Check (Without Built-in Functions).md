@@ -26,5 +26,8 @@ else:
 
 ## Output
 Not a Palindrome
+
+<img width="262" height="155" alt="Screenshot 2026-12-19 194726" src="https://github.com/user-attachments/assets/8e67c112-dbef-410f-9821-0713908fc647" />
+
 ## Result
 Thus, the Python program to check whether the string "google" is a palindrome using string slicing was executed successfully.
