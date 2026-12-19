@@ -39,5 +39,8 @@ Enter a string: Python
 Enter index to remove: 2
 
 New string: Pyhon
+
+<img width="321" height="207" alt="Screenshot 2026-12-19 194701" src="https://github.com/user-attachments/assets/95f968a7-476e-436d-9dbc-35d71c8f6c07" />
+
 ## Result
 Thus, the Python program to remove the character at the specified index from a string was executed successfully.
