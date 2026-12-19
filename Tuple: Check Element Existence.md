@@ -20,5 +20,8 @@ print(8 in x)
 True
 
 True
+
+<img width="180" height="182" alt="Screenshot 2026-12-19 194916" src="https://github.com/user-attachments/assets/b1f3001d-f54b-4a16-acf1-f55b68dae40f" />
+
 ## Result
 Thus, the Python program to check the existence of elements 'n' and 8 in a tuple using the in operator was executed successfully.
