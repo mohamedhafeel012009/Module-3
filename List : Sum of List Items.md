@@ -17,5 +17,8 @@ total = sum(a)
 print("Sum of list items:", total)
 ## Output
 Sum of list items: 150
+
+<img width="352" height="163" alt="Screenshot 2026-12-19 193858" src="https://github.com/user-attachments/assets/7f78173f-19ea-4225-b6af-e6ece5d9f757" />
+
 ## Result
 Thus, the Python program to calculate the sum of all elements in a list using the built-in sum() function was executed successfully.
